@@ -16,5 +16,14 @@ https://www.youtube.com/@TheDucky3D
 
 https://www.youtube.com/@BlendtutsES
 
+https://polyhaven.com/
+
+https://www.textures.com/
+
+https://sketchfab.com/
+
+https://free3d.com/
+
+
 https://www.youtube.com/@AuraProds
 
