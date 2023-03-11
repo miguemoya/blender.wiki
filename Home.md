@@ -5,8 +5,11 @@ Welcome to the blender wiki!
 ## Objetos
 
 Seleccionar todo: A
+
 Borrar: X
+
 Añadir objetos:  May-A
+
 Transformaciones
 * Mover/Trasladar: G
 * Rotar: R
