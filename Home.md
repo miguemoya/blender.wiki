@@ -1,5 +1,36 @@
 Welcome to the blender wiki!
 
+## La interfaz de blender
+
+## Objetos
+
+Seleccionar todo: A
+Borrar: X
+Añadir objetos:  May-A
+Transformaciones
+* Mover/Trasladar: G
+* Rotar: R
+* Escalar: S
+
+
+
+
+## Modelar
+
+## Iluminación
+## Personajes
+## Superficies
+## Esculpir
+## Rigging
+## Formas
+## Animación
+## Renderizar
+
+
+
+
+### Páginas web:
+
 https://www.blendtuts.es
 
 https://www.youtube.com/@DefaultCube
