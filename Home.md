@@ -15,6 +15,24 @@ Transformaciones
 * Rotar: R
 * Escalar: S
 
+Shift + D  --> duplicar objeto
+Alt + D --> para hacer una instancia (duplicado vinculado)
+
+El cursor 3D
+
+Shift + click derecho --> coloca el cursor 3D en cualquier parte
+
+Shift + S  --> Menú del cursor 3D 
+
+Ctrl + Tab --> permite cambiar entre los distintos modos
+
+
+
+
+
+
+
+
 
 
 
